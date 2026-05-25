@@ -5,7 +5,7 @@
 
 <!-- GLITCH TITLE -->
 <h3 align="center">
-  ⚡ FRONTEND.DEV // AI.SYSTEM // NET.ENG ⚡
+  ⚡ FRONTEND.DEV // AI.SYSTEM ⚡
 </h3>
 
 <!-- TYPING EFFECT -->
